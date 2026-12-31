@@ -105,4 +105,4 @@ ZeroGate/
 | `extensions.py` | Initializes database and authentication extensions. |
 | `seed.py` | Populates the database with initial project data. |
 | `policy_engine.py` | Performs security checks, risk assessment, and access decisions. |
-| `report
+
